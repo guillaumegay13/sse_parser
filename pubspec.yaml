@@ -1,0 +1,24 @@
+name: sse_parser
+description: >-
+  A minimal, dependency-free, spec-compliant Server-Sent Events (SSE) parser for
+  Dart and Flutter, with push and stream APIs. Built for LLM token streaming.
+version: 0.1.0
+repository: https://github.com/guillaumegay13/sse_parser
+homepage: https://github.com/guillaumegay13/sse_parser
+issue_tracker: https://github.com/guillaumegay13/sse_parser/issues
+
+topics:
+  - sse
+  - server-sent-events
+  - eventsource
+  - streaming
+  - llm
+
+environment:
+  # Pure Dart 3. Works in any Flutter app and any server-side Dart program —
+  # no Flutter dependency.
+  sdk: '>=3.0.0 <4.0.0'
+
+dev_dependencies:
+  lints: ^4.0.0
+  test: ^1.25.0

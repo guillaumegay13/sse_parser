@@ -1,0 +1,5 @@
+# Dart/pub tool output — never committed for a library package.
+.dart_tool/
+.packages
+pubspec.lock
+build/
